@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Geetha Vaishnavi | AI & Data Science</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="task3.css"/>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand Name -->
+      <a href="#home" class="nav-logo">Geetha<span>Vaishnavi</span></a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"    class="nav-link active">Home</a></li>
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#projects"class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls: Theme toggle + Hamburger -->
+      <div class="nav-controls">
+        <!-- Dark / Light theme toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <!-- Mobile hamburger menu button -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative floating blobs in background -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- Greeting label -->
+      <p class="hero-greeting reveal">👋 Hello, I'm</p>
+
+      <!-- Main name - biggest text on page -->
+      <h1 class="hero-name reveal">
+        <span class="name-first">Geetha</span>
+        <span class="name-last">Vaishnavi</span>
+      </h1>
+
+      <!-- Typewriter animated role text -->
+      <div class="hero-role reveal">
+        <span>I'm a </span>
+        <span class="typewriter" id="typewriter"></span>
+        <span class="cursor">|</span>
+      </div>
+
+      <!-- Short tagline -->
+      <p class="hero-tagline reveal">
+        Motivated B.Tech student in AI & Data Science, passionate about<br>
+        building real-world solutions through continuous learning and innovation.
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-rocket"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Hire Me
+        </a>
+      </div>
+
+      <!-- Social links -->
+      <div class="hero-socials reveal">
+        <a href="https://github.com/GeethaVaishnavi-Thatha" class="social-link" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/geetha-vaishnavi-thatha-158b67337/" class="social-link" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:geethavaishnavithatha55@gmail.com" class="social-link" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="tel:+916300469722" class="social-link" aria-label="Phone">
+          <i class="fas fa-phone"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Decorative right-side card -->
+    <div class="hero-card reveal">
+      <!-- Avatar / profile picture area -->
+      <div class="avatar-ring">
+        <div class="avatar">
+          <!-- Replace src with your photo -->
+          <img src="assets/profile.jpg" alt="Geetha Vaishnavi"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+          <!-- Fallback initials if no image -->
+          <div class="avatar-fallback">GV</div>
+        </div>
+      </div>
+
+      <!-- Floating badge cards around the avatar -->
+      <div class="floating-badge badge-1">
+        <i class="fas fa-graduation-cap"></i> 9.34 CGPA
+      </div>
+      <div class="floating-badge badge-2">
+        <i class="fas fa-certificate"></i> 4+ Certifications
+      </div>
+      <div class="floating-badge badge-3">
+        <i class="fas fa-brain"></i> AI & Data Science
+      </div>
+    </div>
+
+    <!-- Scroll down indicator -->
+    <a href="#about" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section" id="about">
+    <div class="container">
+
+      <!-- Section title -->
+      <div class="section-header reveal">
+        <p class="section-label">Get to know me</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <!-- Left: decorative code card -->
+        <div class="about-visual reveal">
+          <div class="code-card">
+            <div class="code-card-header">
+              <!-- macOS-style window buttons -->
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-card-title">about.py</span>
+            </div>
+            <!-- Fake code snippet for visual effect -->
+            <pre class="code-snippet">
+<span class="code-keyword">student</span> <span class="code-var">=</span> {
+  <span class="code-key">name</span>: <span class="code-str">"Geetha Vaishnavi"</span>,
+  <span class="code-key">role</span>: <span class="code-str">"AI & DS Student"</span>,
+  <span class="code-key">location</span>: <span class="code-str">"Vijayawada 🇮🇳"</span>,
+  <span class="code-key">education</span>: <span class="code-str">"B.Tech AI&DS"</span>,
+  <span class="code-key">available</span>: <span class="code-bool">True</span>,
+  <span class="code-key">passion</span>: [
+    <span class="code-str">"Data Science"</span>,
+    <span class="code-str">"AI/ML"</span>,
+    <span class="code-str">"Problem Solving"</span>
+  ]
+}</pre>
+          </div>
+        </div>
+
+        <!-- Right: About text -->
+        <div class="about-text reveal">
+          <h3>Driven by curiosity, powered by code 🚀</h3>
+          <p>
+            I'm a motivated <strong>B.Tech student in Artificial Intelligence and Data Science</strong>
+            at PSCMR College of Engineering and Technology with strong skills in programming,
+            data structures, and problem-solving.
+          </p>
+          <p>
+            Passionate about emerging technologies and building real-world solutions through
+            continuous learning and innovation. Currently interning at
+            <strong>CodeAlpha</strong>.
+          </p>
+
+          <!-- Key stats row -->
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-number" data-target="4">0</span><span>+</span>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" data-target="9">0</span><span>.34</span>
+              <p>CGPA</p>
+            </div>
+            <div class="stat-box">
+              <span class="stat-number" data-target="7">0</span><span>+</span>
+              <p>Skills</p>
+            </div>
+          </div>
+
+          <!-- Download resume button -->
+          <a href="assets/resume.pdf" target="_blank" class="btn btn-primary">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What I know</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Skill Category 1: Programming -->
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-laptop-code"></i> Programming</h3>
+          <div class="skill-bars">
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Java</span><span>90%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python</span><span>85%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C</span><span>80%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>SQL</span><span>75%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Category 2: Web & Design -->
+        <div class="skill-category reveal">
+          <h3><i class="fas fa-palette"></i> Web & Design</h3>
+          <div class="skill-bars">
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>HTML</span><span>88%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="88"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>CSS</span><span>82%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="82"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Figma</span><span>70%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Data Analysis</span><span>78%</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="78"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Tech stack icon pills -->
+      <div class="tech-pills reveal">
+        <span class="pill"><i class="fab fa-java"></i> Java</span>
+        <span class="pill"><i class="fab fa-python"></i> Python</span>
+        <span class="pill"><i class="fas fa-code"></i> C</span>
+        <span class="pill"><i class="fab fa-html5"></i> HTML</span>
+        <span class="pill"><i class="fab fa-css3-alt"></i> CSS</span>
+        <span class="pill"><i class="fab fa-figma"></i> Figma</span>
+        <span class="pill"><i class="fas fa-database"></i> SQL</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">What I've built</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="project-filters reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="data">Data Science</button>
+        <button class="filter-btn" data-filter="ai">AI/ML</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+
+      <!-- Project cards grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card reveal" data-category="data">
+          <div class="project-img">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#4facfe,#00f2fe)">
+              <i class="fas fa-virus"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <h3>COVID-19 Data Analysis</h3>
+            <p>Performed exploratory data analysis on COVID-19 datasets to identify trends in confirmed cases, recoveries, and deaths using Python.</p>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal" data-category="ai">
+          <div class="project-img">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#a18cd1,#fbc2eb)">
+              <i class="fas fa-eye"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">MediaPipe</span>
+              <span class="tag">AI</span>
+            </div>
+            <h3>Smart Dry Eye Detection</h3>
+            <p>Engineered a real-time eye-tracking system using MediaPipe Face Mesh for blink detection, dry eye risk analysis, and AI-powered fatigue monitoring.</p>
+          </div>
+        </div>
+
+        <!-- Project 3: Portfolio Website -->
+        <div class="project-card reveal" data-category="web">
+          <div class="project-img">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#43e97b,#38f9d7)">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="overlay-btn"><i class="fab fa-github"></i> Code</a>
+              <a href="#" class="overlay-btn"><i class="fas fa-external-link-alt"></i> Live</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <h3>Personal Portfolio</h3>
+            <p>A modern, responsive portfolio website featuring dark/light themes, scroll animations, and interactive UI elements.</p>
+          </div>
+        </div>
+
+      </div><!-- end projects-grid -->
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-label">Get in touch</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Left: contact info cards -->
+        <div class="contact-info reveal">
+          <p class="contact-intro">
+            I'm currently open to <strong>internship opportunities</strong> and
+            <strong>collaborative projects</strong>. Let's build something amazing together!
+          </p>
+
+          <!-- Info items -->
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p>geethavaishnavithatha55@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <p class="contact-label">Phone</p>
+              <p>+91 6300469722</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <p class="contact-label">Location</p>
+              <p>Vijayawada, India 🇮🇳</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-circle" style="color:#22c55e; font-size:0.7rem"></i></div>
+            <div>
+              <p class="contact-label">Status</p>
+              <p>Available for opportunities</p>
+            </div>
+          </div>
+
+          <!-- Social links row -->
+          <div class="contact-socials">
+            <a href="https://github.com/GeethaVaishnavi-Thatha" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/geetha-vaishnavi-thatha-158b67337/" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:geethavaishnavithatha55@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: Contact form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <!-- Name field -->
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+
+            <!-- Email field -->
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+
+            <!-- Subject field -->
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+            </div>
+
+            <!-- Message field -->
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5"
+                        placeholder="Tell me about your project..." required></textarea>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+
+            <!-- Success / Error message area -->
+            <div class="form-feedback" id="formFeedback"></div>
+
+          </form>
+        </div>
+
+      </div><!-- end contact-grid -->
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+
+      <!-- Footer main grid -->
+      <div class="footer-grid">
+
+        <!-- Column 1: Branding -->
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">Geetha<span>Vaishnavi</span></a>
+          <p class="footer-tagline">
+            B.Tech student in AI & Data Science, passionate about building
+            real-world solutions through innovation and continuous learning.
+          </p>
+          <div class="footer-socials">
+            <a href="https://github.com/GeethaVaishnavi-Thatha" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/geetha-vaishnavi-thatha-158b67337/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:geethavaishnavithatha55@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+916300469722" aria-label="Phone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-nav">
+            <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+            <li><a href="#about"><i class="fas fa-chevron-right"></i> About</a></li>
+            <li><a href="#skills"><i class="fas fa-chevron-right"></i> Skills</a></li>
+            <li><a href="#projects"><i class="fas fa-chevron-right"></i> Projects</a></li>
+            <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Info -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-contact">
+            <li><i class="fas fa-envelope"></i> geethavaishnavithatha55@gmail.com</li>
+            <li><i class="fas fa-phone"></i> +91 6300469722</li>
+            <li><i class="fas fa-map-marker-alt"></i> Vijayawada, India</li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Certifications -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Certifications</h4>
+          <ul class="footer-certs">
+            <li><i class="fas fa-award"></i> NPTEL — Java (94%)</li>
+            <li><i class="fas fa-award"></i> Oracle — Data Science Pro</li>
+            <li><i class="fas fa-award"></i> Oracle — Gen AI Pro</li>
+            <li><i class="fas fa-award"></i> Wadhwani — Employability</li>
+          </ul>
+        </div>
+
+      </div><!-- end footer-grid -->
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Geetha Vaishnavi Thatha
+        <p class="footer-credit">B.Tech AI & Data Science · PSCMR College of Engineering & Technology</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scroll to top button (appears after scrolling down) -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="task3.js"></script>
+</body>
+</html>
